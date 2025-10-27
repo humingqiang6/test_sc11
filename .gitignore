@@ -1,3 +1,1 @@
-(date_time_26a392ff.ps1 is a PowerShell script file, which is a source code file, so it should not be added to .gitignore)
-
-(empty — output nothing)
+Nothing to output - the added file 'get_processes.ps1' is a PowerShell script source file and should not be ignored.
