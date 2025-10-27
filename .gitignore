@@ -1,1 +1,51 @@
-Nothing to output - the added file 'check_even.ml' is a source code file (.ml extension indicates OCaml/Standard ML source code) and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# R-specific ignores
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+*.RData
+*.Rds
+*.rds
+*.Rda
+*.rda
+*.Rdump
+*.rdump
+*.Rout
+*.Rout.save
+*.so
+*.o
+*.dll
+*.dylib
+*.zip
+*.tar.gz
+
+# Dependencies
+lib/
+library/
+packrat/
+renv/
+
+# Build artifacts
+dist/
+build/
+*.so
+*.dll
+*.dylib
+*.zip
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.Renviron
+.Rprofile
+```
+
+Wait, let me reconsider this. The only files changed are `scatter_plot.R` (added) and `README.md` (modified). These are both source/config files, and there are no build artifacts, dependencies, or temp files in the change list.
+
+```
+
+```
