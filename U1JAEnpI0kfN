@@ -1,0 +1,66 @@
+# Makefile with compile and clean targets
+
+# Compiler
+CC = gcc
+CXX = g++
+
+# Compiler flags
+CFLAGS = -Wall -Wextra -g
+CXXFLAGS = -Wall -Wextra -g
+
+# Source directory
+SRCDIR = src
+
+# Build directory
+BUILDDIR = build
+
+# Executable name
+TARGET = myprogram
+
+# Find all C and C++ source files
+SOURCES_C := $(wildcard $(SRCDIR)/*.c)
+SOURCES_CPP := $(wildcard $(SRCDIR)/*.cpp)
+
+# Generate object file names
+OBJECTS_C := $(SOURCES_C:$(SRCDIR)/%.c=$(BUILDDIR)/%.o)
+OBJECTS_CPP := $(SOURCES_CPP:$(SRCDIR)/%.cpp=$(BUILDDIR)/%.o)
+OBJECTS := $(OBJECTS_C) $(OBJECTS_CPP)
+
+# Default target
+.PHONY: all
+all: build
+
+# Build target
+.PHONY: build
+build: $(TARGET)
+
+$(TARGET): $(OBJECTS)
+	@echo "Linking objects to create $(TARGET)..."
+	$(CXX) $(OBJECTS) -o $@
+
+$(BUILDDIR)/%.o: $(SRCDIR)/%.c
+	@mkdir -p $(BUILDDIR)
+	@echo "Compiling $<..."
+	$(CC) $(CFLAGS) -c $< -o $@
+
+$(BUILDDIR)/%.o: $(SRCDIR)/%.cpp
+	@mkdir -p $(BUILDDIR)
+	@echo "Compiling $<..."
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Clean target
+.PHONY: clean
+clean:
+	@echo "Cleaning build artifacts..."
+	-rm -rf $(BUILDDIR)
+	-rm -f $(TARGET)
+	@echo "Clean complete."
+
+# Help target
+.PHONY: help
+help:
+	@echo "Available targets:"
+	@echo "  all     - Build the program (default)"
+	@echo "  build   - Build the program"
+	@echo "  clean   - Remove build artifacts and executable"
+	@echo "  help    - Show this help message"
