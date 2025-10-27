@@ -1,24 +1,8 @@
 ```
-# Compiled and build artifacts
-*.plc
-*.plx
-*.plx.*
-
-# Dependencies
-cpan/
-lib/
-blib/
-
-# Logs and temp files
-*.log
+# Temp files
 *.tmp
-*.swp
+temp_*.txt
 
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Logs
+*.log
 ```
