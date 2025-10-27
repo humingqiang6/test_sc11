@@ -3,35 +3,14 @@
 *.o
 *.obj
 *.out
-*.ali
 
-# Dependencies
-*.lib
-*.a
-*.so
-*.dll
+# Executables
+max_finder
 
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+*.temp
 
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
-*.coverage
-
-# Build directories
-build/
-dist/
-target/
+# Logs
+*.log
 ```
