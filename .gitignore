@@ -1,13 +1,15 @@
 ```
 # Compiled and build artifacts
-*.plc
-*.plx
-*.plx.*
+*.beam
+*.app
+*.ez
+ebin/
+*.o
+*.obj
 
 # Dependencies
-cpan/
-lib/
-blib/
+rebar3/
+_build/
 
 # Logs and temp files
 *.log
