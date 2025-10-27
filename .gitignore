@@ -1,1 +1,4 @@
-Nothing to output - the change list contains only a single Python source file (`matrix_mult_ckpk3kazgy.py`) which should not be ignored.
+```
+# Kubernetes config
+k8s-service-*.yaml
+```
