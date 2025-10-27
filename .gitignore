@@ -1,5 +1,35 @@
-(button-style-9472.css is a source file, not a build artifact or temporary file, so no .gitignore rules are needed)
+```
+# Compiled MATLAB files
+*.mex*
+*.mat
+*.fig
+*.p
 
-```gitignore
+# Temporary files
+*.tmp
+*.temp
 
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Build artifacts
+dist/
+build/
+target/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
 ```
