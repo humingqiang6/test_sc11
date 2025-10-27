@@ -1,24 +1,10 @@
 ```
-# Compiled and build artifacts
-*.plc
-*.plx
-*.plx.*
-
-# Dependencies
-cpan/
-lib/
-blib/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+.terraform.lock.hcl
 ```
