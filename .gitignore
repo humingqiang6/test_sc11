@@ -1,4 +1,1 @@
-```
-# Build system
-Makefile.project
-```
+Nothing should be ignored since only source files (.py) were added and no build artifacts, dependencies, or temporary files are present in the changes.
