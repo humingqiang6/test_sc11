@@ -1,4 +1,51 @@
 ```
-# Build system
-Makefile.project
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.dll
+*.so
+*.a
+*.lib
+*.dylib
+*.class
+*.pyc
+__pycache__/
+*.swp
+*.swo
+*.tmp
+*.log
+*.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
+.julia/
+.julia-*/
+zig*/
+target/
+.gradle/
+build/
+dist/
+*.egg-info/
+.Python
+.pytest_cache/
+.mypy_cache/
+.coverage
+coverage/
+htmlcov/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
