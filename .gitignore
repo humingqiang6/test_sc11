@@ -1,4 +1,40 @@
 ```
-# Configuration files
-*.toml
+# Compiled and build artifacts
+*.plc
+*.plx
+*.po
+*.so
+*.o
+*.obj
+
+# Dependencies
+lib/
+deps/
+build/
+dist/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
