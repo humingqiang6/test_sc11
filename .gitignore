@@ -1,4 +1,4 @@
 ```
-# Kubernetes config
-k8s-service-config-*.yaml
+# Swap result files
+swap_result_*.txt
 ```
