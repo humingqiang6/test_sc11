@@ -1,33 +1,45 @@
-```swift
-# Xcode
-*.xcodeproj/
-*.xcworkspace/
-*.xcuserstate
-xcuserdata/
-
-# Build
-build/
-*.build/
-DerivedData/
-
-# Swift
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sbb
-*.sbl
-
-# Temporary files
-*.tmp
-*.temp
+```
+# Compiled and build artifacts
+*.vcd
+*.fst
 *.log
+*.tmp
+*.out
+*.bin
+*.hex
+*.bit
+*.svi
+*.pb
 
-# Environment
+# Dependencies and build directories
+build/
+dist/
+target/
+*.build/
+*.dist/
+
+# Simulation and synthesis tools
+*.vvp
+*.blif
+*.edif
+*.ngc
+*.bit
+*.mcs
+*.hex
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Dependencies
-Pods/
-Carthage/
+# Logs
+*.log
+**/logs/
 ```
