@@ -3,22 +3,5 @@
 *.o
 *.obj
 *.out
-
-# Dependencies
-.julia/
-.zig/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-.env.*
+sort_array
 ```
