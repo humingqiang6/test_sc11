@@ -1,1 +1,33 @@
-Nothing to output - the change list contains only a single Python source file (`matrix_mult_ckpk3kazgy.py`) which should not be ignored.
+```swift
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserstate
+xcuserdata/
+
+# Build
+build/
+*.build/
+DerivedData/
+
+# Swift
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sbb
+*.sbl
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Dependencies
+Pods/
+Carthage/
+```
