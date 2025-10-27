@@ -1,4 +1,33 @@
 ```
-# Test files
-*.test.js
+# R build artifacts
+*.r
+*.Rout
+*.o
+*.so
+*.dll
+*.dylib
+*.tar.gz
+
+# R dependency directories
+R.cache/
+Rplots.pdf
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.Rhistory
+.RData
+.Rproj.user/
+.Rprofile
 ```
