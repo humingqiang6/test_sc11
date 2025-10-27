@@ -1,13 +1,4 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Database/sql files (if generated)
-*.sql
+# Compiled and build artifacts
+*.v
 ```
