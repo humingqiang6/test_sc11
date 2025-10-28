@@ -1,52 +1,44 @@
 ```
-# Elixir/Erlang specific ignores
-*.beam
-*.ez
-.erlang.cookie
-.eunit
-.rebar
-.rebar3
-_*
-ebin/
-include/
-priv/
-.coverage/
-.cover/
-.mypy_cache/
-.elixir_ls/
-
-# Dependencies
-deps/
-_build/
-
-# Environment
-.env
-.env.local
-.env.*
+# Temporary and shell scripts
+*.sh
+!e9cf464e90310a1e.sh
+!list_files.sh
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
 
 # Build artifacts
 dist/
 build/
 target/
+coverage/
+htmlcov/
+*.pyc
+*.class
+*.o
+*.obj
+*.out
+
+# System files
+.DS_Store
+Thumbs.db
 ```
-elixir.zip
