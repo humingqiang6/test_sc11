@@ -1,1 +1,40 @@
-Nothing to ignore - the added file is a PHP source file which should be tracked in version control.
+```
+# MATLAB/Octave compiled files
+*.m~
+
+# Temporary files
+*.tmp
+*~
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build artifacts
+build/
+dist/
+target/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# System files
+.DS_Store
+Thumbs.db
+```
