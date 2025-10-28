@@ -1,24 +1,26 @@
-```
+```perl
 # Compiled and build artifacts
-*.beam
-*.o
-*.obj
-
-# Dependencies
-ebin/
-deps/
+*.pl~
 
 # Logs and temp files
-*.log
 *.tmp
 *.swp
-
-# Editors
-.vscode/
-.idea/
+*.log
 
 # Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backup and temp files
+*~
+.#*
+.DS_Store
+Thumbs.db
 ```
