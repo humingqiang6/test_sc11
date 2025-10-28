@@ -1,4 +1,1 @@
-```
-# Configuration files
-*.toml
-```
+Nothing to output - the added files are both .groovy source files, which are source code and should not be ignored.
