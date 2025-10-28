@@ -1,18 +1,27 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+```
+# Zig compiler distribution
+zig-linux-x86_64-0.13.0/
+zig.tar.xz
 
-# Other files and folders
-.settings/
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
+# Dependencies
+zig-*/
 
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+```
