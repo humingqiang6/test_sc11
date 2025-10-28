@@ -1,5 +1,4 @@
-```
-# Temporary files
-*.tmp
-tmp.*.toml
+```yaml
+# Config file for nginx deployment
+!nginx-deployment.yaml
 ```
