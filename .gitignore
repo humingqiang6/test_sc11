@@ -2,13 +2,6 @@
 # Compiled and build artifacts
 *.pyc
 __pycache__/
-*.o
-*.obj
-
-# Dependencies
-.venv/
-venv/
-node_modules/
 
 # Logs and temp files
 *.log
@@ -24,26 +17,18 @@ node_modules/
 .vscode/
 .idea/
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# MyPy
-.mypy_cache/
-
-# Pytest
-.pytest_cache/
-
-# Distribution / packaging
-dist/
+# Python specific
+*.py[cod]
+*$py.class
+*.so
+.Python
 build/
+dist/
 *.egg
 *.egg-info/
-pip-log.txt
-pip-delete-this-directory.txt
+*.dist-info/
+*.egg-info/
 
-# System files
-.DS_Store
-Thumbs.db
+# Generated files
+scraped_titles_*.py
 ```
