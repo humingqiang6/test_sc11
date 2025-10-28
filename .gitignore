@@ -1,4 +1,5 @@
 ```
-# Compiled and build artifacts
-*.pp
+# Temporary memory check scripts
+memory_check_*.sh
+save_random_memory_check*.sh
 ```
