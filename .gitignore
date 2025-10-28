@@ -1,55 +1,9 @@
 ```
-# Build artifacts
-bin/
-obj/
-
-# Dependencies
-**/packages/
-**/node_modules/
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.temp
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Configuration files
+*.ini
 
 # Environment files
 .env
 .env.local
 *.env.*
-
-# IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Compiled files
-*.dll
-*.exe
-*.pdb
-*.so
-*.dylib
-
-# Coverage reports
-coverage/
-htmlcov/
-*.coverage
-
-# Distribution / packaging
-dist/
-build/
-*.egg
-*.egg-info/
-*.whl
-
-# F# specific
-**/bin/
-**/obj/
-*.fsproj.user
 ```
