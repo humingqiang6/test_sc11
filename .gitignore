@@ -1,7 +1,8 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-sort_array
+# Web artifacts
+*.html
+
+# If this HTML file is generated/compressed, consider adding:
+# *.html.gz
+# *.html.bz2
 ```
