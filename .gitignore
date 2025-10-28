@@ -1,31 +1,42 @@
 ```
+# Zig build artifacts and dependencies
+zig-*/
+**/zig-cache/
+**/zig-out/
+
+# Compiled binaries
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+*.out
+
 # Dependencies
-node_modules/
+**/node_modules/
+**/venv/
+**/env/
+**/.venv/
+**/deps/
 
-# Build artifacts
-dist/
-build/
-target/
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+*.swo
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Temp files
-*.tmp
-*.swp
-*~
-
-# Editor/IDE
+# Editors
 .vscode/
 .idea/
-
-# Package lock
-package-lock.json
+*.swp
+*.swo
 
 # System files
 .DS_Store
@@ -36,27 +47,7 @@ coverage/
 htmlcov/
 *.coverage
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Java
-*.class
-*.jar
-*.war
-*.ear
-hs_err_pid*
-
-# Node.js
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Compressed files
+# Compression artifacts
 *.zip
 *.gz
 *.tar
@@ -80,6 +71,4 @@ yarn-error.log*
 *.tar.xz
 *.tar.zst
 
-# Temp test files
-.temp_test_name
 ```
