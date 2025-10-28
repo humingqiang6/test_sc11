@@ -1,49 +1,58 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.class
 *.pyc
 __pycache__/
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sib~
-*.dSYM/
-build/
-dist/
-*.app/
-*.framework/
-*.dylib
-*.so
-*.a
+*.o
+*.obj
 
 # Dependencies
-node_modules/
-venv/
 .venv/
-.env
-.env.local
-.env.*
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
-*.DS_Store
-Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # Coverage
+.coverage
 coverage/
 htmlcov/
-.coverage
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Distribution / packaging
+.Python
+*.so
+.PyInstaller/
+dist/
+build/
+*.egg-info/
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.tox/
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Compressed files
 *.zip
