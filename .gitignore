@@ -1,33 +1,5 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+(user-profile-component-4b8c2a.ts is a source file, so no ignores needed)
 
-# Dependencies
-vendor/
-*.mod
-*.sum
+```ts
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Go-specific
-*.exe
-*.dll
-*.so
-*.a
-*.dylib
-*.plist
 ```
