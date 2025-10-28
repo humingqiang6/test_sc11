@@ -1,6 +1,1 @@
-```
-# Zig build artifacts and tools
-zig-*/
-!point.zig
-*.tar.xz
-```
+Nothing should be ignored based on the provided file changes. The added files (`memory_check.sh` and `memory_check_random.sh`) are shell script source files that should be tracked in version control.
