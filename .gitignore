@@ -1,1 +1,26 @@
-Nothing needs to be added to .gitignore for this change list. The added file `counter-5647799.vue` is a source code file that should be tracked in version control.
+```
+# PHP compiled files
+*.php~
+
+# Temporary files
+*.tmp
+*.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
