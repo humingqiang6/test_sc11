@@ -1,15 +1,55 @@
 ```
-# LaTeX build artifacts
-*.aux
+# Build artifacts
+bin/
+obj/
+
+# Dependencies
+**/packages/
+**/node_modules/
+
+# Logs
 *.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Compiled files
+*.dll
+*.exe
+*.pdb
+*.so
+*.dylib
+
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
+
+# Distribution / packaging
+dist/
+build/
+*.egg
+*.egg-info/
+*.whl
+
+# F# specific
+**/bin/
+**/obj/
+*.fsproj.user
 ```
