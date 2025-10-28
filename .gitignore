@@ -1,4 +1,4 @@
 ```
-# SQL query files
-*.sql
+# Configuration files
+serverless-*.yml
 ```
