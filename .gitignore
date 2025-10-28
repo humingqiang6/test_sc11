@@ -1,33 +1,47 @@
-```swift
-# Xcode
-*.xcodeproj/
-*.xcworkspace/
-*.xcuserstate
-xcuserdata/
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# Build
-build/
-*.build/
-DerivedData/
+# Dependencies
+.venv/
+venv/
+node_modules/
 
-# Swift
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sbb
-*.sbl
-
-# Temporary files
-*.tmp
-*.temp
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 .env.*
 
-# Dependencies
-Pods/
-Carthage/
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+*.whl
+
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Test files
+.pytest_cache/
+.mypy_cache/
 ```
