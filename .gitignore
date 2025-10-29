@@ -1,75 +1,34 @@
 ```
 # Compiled and build artifacts
-*.m
+*.ji
 *.o
 *.obj
 *.out
-*.exe
-*.dll
 *.so
-*.a
-*.class
-*.pyc
-__pycache__/
+*.dylib
+*.dll
 
 # Dependencies
-node_modules/
-venv/
-.venv/
+.julia/
+*.julia/
+julia-*/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage and testing
+.coverage
+coverage/
+htmlcov/
+
+# Environment
 .env
 .env.local
 *.env.*
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-.mypy_cache/
-.pytest_cache/
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
