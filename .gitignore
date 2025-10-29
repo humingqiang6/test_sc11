@@ -4,10 +4,10 @@
 __pycache__/
 *.o
 *.obj
-*.class
+*.exe
 *.dll
 *.so
-*.exe
+*.a
 *.out
 
 # Dependencies
@@ -27,21 +27,27 @@ venv/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Build directories
 dist/
 build/
 target/
 .gradle/
+
+# Python specific
 .mypy_cache/
 .pytest_cache/
-coverage/
-htmlcov/
-*.coverage
 
 # Compressed files
 *.zip
