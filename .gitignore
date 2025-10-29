@@ -1,11 +1,10 @@
-```
-# Configuration and setup files
-*.pp
+```bash
+# Temporary shell scripts
+*.sh~
 
 # Logs and temp files
-*.log
 *.tmp
-*.swp
+*.log
 
 # Environment
 .env
@@ -19,32 +18,4 @@
 # System files
 .DS_Store
 Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Build artifacts
-*.pyc
-__pycache__/
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-dist/
-build/
 ```
