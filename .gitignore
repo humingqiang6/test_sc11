@@ -1,27 +1,4 @@
-```
-# Zig compiler distribution
-zig-linux-x86_64-0.13.0/
-zig.tar.xz
-
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-zig-*/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
+```toml
+# Configuration backup files
+config_*.toml
 ```
