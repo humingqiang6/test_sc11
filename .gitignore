@@ -1,33 +1,18 @@
 ```
-# R build artifacts
-*.r
-*.Rout
-*.o
-*.so
-*.dll
-*.dylib
-*.tar.gz
+# Compiled and build artifacts
+*.js
 
-# R dependency directories
-R.cache/
-Rplots.pdf
-
-# Temporary files
-*.tmp
-*.temp
-*~
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
-.Rhistory
-.RData
-.Rproj.user/
-.Rprofile
+# Editors
+.vscode/
+.idea/
 ```
