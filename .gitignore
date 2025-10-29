@@ -1,15 +1,20 @@
 ```
-# PHP compiled files
-*.php~
-
-# Temporary files
+# Temporary and backup files
 *.tmp
-*.swp
+*.bak
+*.backup
+*~
+.swp
+.swo
 
-# Environment files
+# Shell script backups
+*.sh.bak
+*.sh~
+
+# Environment and config
 .env
 .env.local
-*.env.*
+.env.*
 
 # Logs
 *.log
