@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <application>
+        <name>Sample Application</name>
+        <version>1.0.0</version>
+        <description>A sample application configuration</description>
+    </application>
+    
+    <database>
+        <host>localhost</host>
+        <port>5432</port>
+        <name>sample_db</name>
+        <username>admin</username>
+        <password>secret123</password>
+        <connection_timeout>30</connection_timeout>
+    </database>
+    
+    <server>
+        <host>0.0.0.0</host>
+        <port>8080</port>
+        <max_connections>100</max_connections>
+        <ssl_enabled>false</ssl_enabled>
+    </server>
+    
+    <logging>
+        <level>INFO</level>
+        <file_path>/var/log/app.log</file_path>
+        <max_size>10MB</max_size>
+        <backup_count>5</backup_count>
+    </logging>
+    
+    <features>
+        <feature name="user_authentication" enabled="true"/>
+        <feature name="data_encryption" enabled="true"/>
+        <feature name="api_rate_limiting" enabled="false"/>
+        <feature name="email_notifications" enabled="true"/>
+    </features>
+    
+    <cache>
+        <enabled>true</enabled>
+        <type>redis</type>
+        <host>localhost</host>
+        <port>6379</port>
+        <ttl>3600</ttl>
+    </cache>
+</configuration>
