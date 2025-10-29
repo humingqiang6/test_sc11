@@ -1,8 +1,1 @@
-```
-# SQL query files (if they are generated/temporary)
-*.sql
-
-# If these are build artifacts or temporary files, ignore them
-query_users_orders_*.sql
-users_orders_query_*.sql
-```
+Nothing should be ignored based on the provided file changes, as they are all Python source files (.py) which are legitimate project files that should be tracked in version control.
