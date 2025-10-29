@@ -1,1 +1,36 @@
-Nothing to output - the change list contains only a Dart source file (.dart) which is a source code file and should not be ignored.
+```
+# R-specific ignores
+*.RData
+*.Rhistory
+.Rproj.user/
+.Rapp.history
+.Rprofile
+.Renviron
+
+# Compiled and build artifacts
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+
+# Dependencies
+renv/
+packrat/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.Rhistory
+.RData
+*.Rproj
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
