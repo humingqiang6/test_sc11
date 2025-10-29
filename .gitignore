@@ -1,1 +1,10 @@
-Nothing needs to be added to .gitignore for this change list. The added file `VSb1EdAqEY.lua` is a source code file that should be tracked in version control.
+```
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration files that might contain sensitive data
+*config*.json
+server_config_*.json
+```
