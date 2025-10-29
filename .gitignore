@@ -1,1 +1,4 @@
-Nothing should be ignored since only a Kotlin source file (ACdGryWibm.kt) was added, which is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.r
+```
