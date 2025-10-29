@@ -1,9 +1,1 @@
-```
-# VBA/Office files
-*.bas
-*.vba
-*.vbs
-*.vbe
-*.ds_store
-Thumbs.db
-```
+Nothing needs to be added to .gitignore for this change list, as it only contains a single HTML source file being added.
