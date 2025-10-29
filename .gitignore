@@ -1,1 +1,1 @@
-(binary_classifier_model.py and zh23u07non.py are Python source files, which should not be ignored according to the rules)
+Nothing should be ignored since the added files are both Python source files (.py) which are legitimate source code files that should be tracked in version control.
