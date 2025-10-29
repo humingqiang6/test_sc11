@@ -1,1 +1,30 @@
-Nothing should be ignored based on the provided file changes, as only a TypeScript source file (`user-profile.component.ts`) was added without any build artifacts, dependencies, or temporary files.
+```
+# Compiled and build artifacts
+*.tsbuildinfo
+*.js
+*.js.map
+*.ts.map
+
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Coverage and test results
+coverage/
+htmlcov/
+.nyc_output/
+.jest/
+```
