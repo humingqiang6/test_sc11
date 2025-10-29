@@ -1,23 +1,25 @@
 ```
-# Compiled and build artifacts
+# R-specific ignores
+.Rproj.user/
+.Rhistory
+.Rdata
+*.RData
+*.rds
+*.Rds
+*.rda
+*.Rda
 *.o
-*.obj
-*.out
+*.so
+*.dll
 
 # Dependencies
-vendor/
+lib/
+library/
 
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+*.log
 
 # Environment
-.env
-.env.local
-*.env.*
+.Renviron
 ```
