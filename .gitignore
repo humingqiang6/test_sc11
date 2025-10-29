@@ -1,55 +1,42 @@
-# Documentation
-*.md.swp
-*.md~
-
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 # Dependencies
 node_modules/
 venv/
 .venv/
 __pycache__/
-*.egg-info/
-dist/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Environment
+.env
+.env.local
+*.env.*
+# Editors
+.vscode/
+.idea/
+# Build directories
 build/
+dist/
 target/
-.gradle/
-.cargo/
-.pip/
-.mypy_cache/
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
-
-# System files
-.DS_Store
-Thumbs.db
+# Python specific
 *.pyc
+*.pyo
+*.pyd
+# Java specific
 *.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
+*.jar
+*.war
+# C/C++ specific
 *.a
-*.out
+*.so
+*.dll
+*.exe
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -72,3 +59,4 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+```
