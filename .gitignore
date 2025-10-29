@@ -1,1 +1,9 @@
-Nothing to output - the added files are Python source files (.py) which should not be ignored.
+```
+# Script files that might be temporary or generated
+*.sh
+!backup_script.sh
+!xYBYLdyLg2.sh
+
+# If these are executable scripts that should be versioned, remove the ignore rules
+# The ! prefix ensures the specific files are not ignored
+```
