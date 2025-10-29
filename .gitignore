@@ -1,3 +1,52 @@
-```
-*.sql
+```zig
+# Zig build artifacts
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+*.dylib
+*.pdb
+*.d
+*.cache
+
+# General build artifacts
+build/
+dist/
+target/
+
+# Dependencies
+deps/
+vendor/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
+# OS files
+.DS_Store
+Thumbs.db
 ```
