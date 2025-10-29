@@ -1,3 +1,25 @@
 ```
-*.xml
+# Environment and config files
+*.env
+*.env.*
+.env.local
+
+# Temporary and backup files
+*.tmp
+*.bak
+*~
+.swp
+.swo
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*~
+*.bak
+*.backup
 ```
