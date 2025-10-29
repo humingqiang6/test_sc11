@@ -1,18 +1,32 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+```
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
 
-# Other files and folders
-.settings/
+# Dependencies
+*.mat
+*.fig
+*.mlock
 
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+```
