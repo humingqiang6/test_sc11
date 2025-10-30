@@ -1,0 +1,9 @@
+---
+# Ansible task to copy a file
+- name: Copy file from source to destination
+  copy:
+    src: /path/to/source/file.txt
+    dest: /path/to/destination/file.txt
+    mode: '0644'
+    backup: yes
+  become: yes
