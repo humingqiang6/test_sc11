@@ -1,9 +1,5 @@
 ```
-# Temporary files
-*.tmp
-tmp.*
-
-# Compiled/Generated files
-*.adb
-*.ads
+# Puppet related
+*.pp.bak
+*.pp~
 ```
