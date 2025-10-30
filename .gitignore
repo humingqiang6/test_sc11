@@ -1,8 +1,5 @@
 ```
-# Web artifacts
-*.html
-
-# If this HTML file is generated/compressed, consider adding:
-# *.html.gz
-# *.html.bz2
+*.tmp
+*.swp
+*.log
 ```
