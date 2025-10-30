@@ -1,0 +1,10 @@
+# External variables file
+external_var1: "This is from external file"
+external_var2: 12345
+external_list:
+  - item_a
+  - item_b
+  - item_c
+external_dict:
+  key_a: value_a
+  key_b: value_b
