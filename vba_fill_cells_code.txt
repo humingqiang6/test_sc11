@@ -1,0 +1,24 @@
+Sub FillCellsUsingLoops()
+    Dim i As Integer
+    Dim j As Integer
+    
+    ' Fill cells in a grid pattern using nested loops
+    For i = 1 To 10 ' Rows
+        For j = 1 To 5 ' Columns
+            ' Fill cells with a pattern: "Row-Col" format
+            Cells(i, j).Value = "R" & i & "C" & j
+        Next j
+    Next i
+    
+    ' Additional example: Fill a column with numbers
+    For i = 1 To 20
+        Cells(i, 7).Value = "Number: " & i
+    Next i
+    
+    ' Example: Fill a row with repeated text
+    For j = 1 To 15
+        Cells(12, j).Value = "Col " & j
+    Next j
+    
+    MsgBox "Cells have been filled using loops!", vbInformation
+End Sub
