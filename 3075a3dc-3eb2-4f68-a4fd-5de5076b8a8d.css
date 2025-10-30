@@ -1,0 +1,27 @@
+/* Estilos para un diseño de cuadrícula con Flexbox */
+.grid-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px; /* Espacio entre elementos */
+  justify-content: flex-start; /* Alineación horizontal */
+  align-items: flex-start; /* Alineación vertical */
+}
+
+.grid-item {
+  flex: 1 1 200px; /* Crecimiento, reducción, base */
+  min-width: 0; /* Permite que se reduzca por debajo del contenido */
+  padding: 16px;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+/* Opcional: Establecer un número fijo de columnas */
+.grid-container.fixed-columns {
+  flex-wrap: nowrap;
+}
+
+.grid-container.fixed-columns .grid-item {
+  flex: 1; /* Ocupa igual espacio */
+}
