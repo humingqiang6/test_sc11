@@ -1,1 +1,3 @@
-Nothing should be ignored based on the provided file changes. The only added file is `ViewController_2025.swift`, which is a Swift source code file and should not be ignored.
+```
+*.proto
+```
