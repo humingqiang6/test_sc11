@@ -1,9 +1,4 @@
 ```
-# VBA/Office files
-*.bas
-*.vba
-*.vbs
-*.vbe
-*.ds_store
-Thumbs.db
+zig-cache/
+*.zig-cache
 ```
