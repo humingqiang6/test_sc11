@@ -1,0 +1,1 @@
+{Matemáticas: 8.5, Lengua: 9.0, Ciencias: 7.5, Historia: 8.0, Arte: 9.5}
