@@ -1,1 +1,9 @@
-(empty)
+```
+# Temp files
+*.tmp
+*.swp
+*.swo
+
+# Example temp file pattern
+tmp.*
+```
