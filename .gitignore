@@ -1,1 +1,29 @@
-Nothing to ignore - the added file is a PHP source file which should be tracked in version control.
+```
+# Compiled and build artifacts
+*.jl.c
+*.jl.so
+*.o
+*.obj
+*.out
+
+# Dependencies
+.julia/
+.julia_packages/
+deps/
+build/
+dist/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.julia/config/
+.julia/logs/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
