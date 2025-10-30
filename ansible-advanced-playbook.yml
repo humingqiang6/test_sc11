@@ -1,0 +1,63 @@
+---
+- name: Advanced variable definition and random file saving
+  hosts: localhost
+  gather_facts: yes
+  vars:
+    # Simple variables
+    app_name: "MyApplication"
+    version: "1.0.0"
+    
+    # List variables
+    dependencies:
+      - python3
+      - nodejs
+      - redis
+    
+    # Dictionary variables
+    config:
+      port: 8080
+      debug: true
+      environment: "production"
+    
+    # Variables using Jinja2 templating
+    server_name: "{{ ansible_hostname }}"
+    timestamp: "{{ ansible_date_time.iso8601 }}"
+    
+  vars_files:
+    - /workspace/external_vars.yml  # This file will be created separately
+    
+  tasks:
+    - name: Generate random filename with timestamp
+      set_fact:
+        random_filename: "/tmp/ansible_output_{{ 1000000 | random }}_{{ ansible_date_time.epoch }}.txt"
+
+    - name: Save various types of variables to file
+      copy:
+        content: |
+          Application Information:
+          ----------------------
+          Name: {{ app_name }}
+          Version: {{ version }}
+          
+          Dependencies:
+          {{ dependencies | to_nice_yaml | indent(2) }}
+          
+          Configuration:
+          {{ config | to_nice_yaml | indent(2) }}
+          
+          System Information:
+          Server: {{ server_name }}
+          Timestamp: {{ timestamp }}
+          
+          Calculated Value: {{ 5 * 10 }}
+          
+          Conditional Value: 
+          {% if config.debug %}Debug mode is enabled{% else %}Debug mode is disabled{% endif %}
+        dest: "{{ random_filename }}"
+      register: file_result
+
+    - name: Display information
+      debug:
+        msg: 
+          - "Variables saved to file: {{ random_filename }}"
+          - "File exists: {{ file_result.dest }}"
