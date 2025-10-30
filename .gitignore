@@ -1,35 +1,23 @@
 ```
-# Compiled MATLAB files
-*.mex*
-*.mat
-*.fig
-*.p
-
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
+# Compiled and build artifacts
+*.rs.bk
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+# Dependencies
+target/
+# Logs and temp files
 *.log
-
-# Environment files
+*.tmp
+*.swp
+# Environment
 .env
 .env.local
-*.env.*
-
+.env.*
 # Editors
 .vscode/
 .idea/
-
-# Build artifacts
-dist/
-build/
-target/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
 ```
