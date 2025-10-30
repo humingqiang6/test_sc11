@@ -1,32 +1,4 @@
 ```
-# Compiled and build artifacts
-*.mex*
-*.o
-*.obj
-*.dll
-*.so
-*.dylib
-*.a
-*.lib
-
-# Dependencies
-*.mat
-*.fig
-*.mlock
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
+# Ansible temporary files
+ansible_task_*.yml
 ```
