@@ -1,45 +1,50 @@
-```
 # Compiled and build artifacts
-*.vcd
-*.log
-*.tmp
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
 *.out
-*.bin
-*.hex
-*.bit
-*.sof
-*.pof
-*.jed
-*.svf
-*.tap
-*.vvp
-*.fst
-*.ghw
-*.vcd~
-*.log~
-# Simulation and synthesis tools
-sim/
-sim_build/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+.mypy_cache/
+.pytest_cache/
+dist/
 build/
 target/
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-# Editors
-.vscode/
-.idea/
+.gradle/
+
+# Logs and temp files
+*.log
+*.tmp
 *.swp
 *.swo
+
 # Environment
 .env
 .env.local
 *.env.*
-# Coverage and testing
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
 coverage/
 htmlcov/
 .coverage
+
 # Compressed files
 *.zip
 *.gz
@@ -63,4 +68,3 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
