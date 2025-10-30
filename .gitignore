@@ -1,39 +1,48 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Temporary files
+*.tmp
+tmp.*
 
-# Dependencies
-__pycache__/
-*.pyc
-*.pyo
+# Kubernetes/Ingress related (if generated)
+*.yaml.swp
+*.yml.swp
 
 # Logs and temp files
 *.log
-*.tmp
-*.swp
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
 
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# System files
+.DS_Store
+Thumbs.db
+
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Distribution
-dist/
-build/
-target/
-
-# Compression
+# Compressed files
 *.zip
 *.gz
 *.tar
