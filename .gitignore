@@ -1,1 +1,11 @@
-Nothing to output - the added files are Python source files (.py) which should not be ignored.
+```
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.backup
+*.lock.hcl
+```
