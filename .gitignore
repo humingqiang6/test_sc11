@@ -1,44 +1,49 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.class
 *.pyc
 __pycache__/
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sib~
-*.dSYM/
-build/
-dist/
-*.app/
-*.framework/
-*.dylib
+*.o
+*.obj
+*.out
+*.class
+*.dll
 *.so
 *.a
+*.exe
 
 # Dependencies
-node_modules/
-venv/
 .venv/
-.env
-.env.local
-.env.*
+venv/
+node_modules/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+.julia/
+zig*/
+julia-*/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 *.swo
-*.DS_Store
-Thumbs.db
+*.out
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Coverage
 coverage/

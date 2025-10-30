@@ -1,0 +1,24 @@
+Contagem de palavras:
+====================
+a: 1
+contagem: 1
+contar: 1
+contém: 1
+de: 2
+diferentes: 1
+e: 1
+em: 1
+este: 2
+exemplo: 1
+feita: 1
+hash: 1
+outras: 1
+palavras: 3
+para: 1
+perl: 1
+repetidas: 1
+texto: 2
+um: 2
+usando: 1
+várias: 1
+é: 2
