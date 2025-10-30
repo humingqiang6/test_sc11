@@ -1,4 +1,4 @@
-```gitignore
-# Image files
-*.png
+```
+# Logs
+*.log
 ```
