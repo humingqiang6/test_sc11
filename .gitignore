@@ -1,3 +1,52 @@
-(api_script_template.py and zkpr5olleg.py are source files, no build artifacts, dependencies, or temp files in the changes)
+```yaml
+# Configuration and deployment files
+*.yaml
+*.yml
 
-(empty - output nothing)
+# Kubernetes/Deployment artifacts
+*.yaml
+nginx-deployment.yaml
+
+# Temporary and backup files
+*.tmp
+*~
+.swp
+.swo
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Build and distribution
+dist/
+build/
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.venv/
+```
