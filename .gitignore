@@ -1,5 +1,33 @@
 ```
-# Thrift generated files
-*.thrift.gen-*/
-gen-*/
+# Elixir specific ignores
+*.beam
+*.ez
+ebin/
+_build/
+cover/
+.erlang.cookie
+*.dump
+
+# Dependencies
+deps/
+node_modules/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# System
+.DS_Store
+Thumbs.db
 ```
