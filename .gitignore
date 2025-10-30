@@ -1,3 +1,1 @@
-(date_time_31087.ps1 is a PowerShell script file, which is a source code file, so it should not be added to .gitignore)
-
-(empty — output nothing)
+Nothing should be ignored in this case. The added file 'menu_nav.html' is a source code file that should be tracked in version control. Since there are no build artifacts, dependencies, or temporary files in the changes, no .gitignore rules are needed.
