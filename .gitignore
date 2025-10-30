@@ -1,1 +1,21 @@
-Nothing to output - the added file `lambda_function_kwkhpysj.py` is a source code file and should not be ignored.
+```
+# Dependency directories
+julia-*/
+
+# Compressed files
+*.tar.gz
+*.gz
+*.zip
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.Z
+*.lz
+*.lzo
+*.tar
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+```
