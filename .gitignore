@@ -1,4 +1,7 @@
 ```
-# PowerShell script files
-*.ps1
+# Compiled files
+*.class
+
+# Dependencies
+scala-*.deb
 ```
