@@ -1,27 +1,16 @@
 ```
-# Swift build artifacts
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sbb
-*.bc
+# Assembly/build artifacts
+*.asm
 *.o
+*.obj
+*.out
 
-# Xcode
-*.xcodeproj/
-*.xcworkspace/
-*.xcuserstate
-xcuserdata/
-build/
-DerivedData/
-
-# iOS/Mac
-*.app
-*.ipa
-*.dSYM/
-*.lproj/
-
-# Temporary files
-*.tmp
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 ```
