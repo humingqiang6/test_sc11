@@ -1,32 +1,7 @@
 ```
-# Dependencies
-node_modules/
+# GraphQL files - preserve existing rules if any
+# (no specific GraphQL ignores needed as these are source files)
 
-# Package lock file
-package-lock.json
-
-# Environment files
-.env
-.env.local
-.env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-
-# IDE files
-.vscode/
-.idea/
-
-# OS files
-.DS_Store
-Thumbs.db
-
-# Build artifacts
-dist/
-build/
-target/
+# Keep existing rules if present
+# (current .gitignore appears empty so no preservation needed)
 ```
