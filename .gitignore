@@ -1,3 +1,35 @@
-(todo_list_12345.md is a source file, not a build artifact or dependency, so no .gitignore rules needed)
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.exs~
 
-(empty - output nothing)
+# Dependencies
+.deps/
+_build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Elixir specific
+ebin/
+cover/
+erl_crash.dump
+*.ez
+.rebar3/
+```
