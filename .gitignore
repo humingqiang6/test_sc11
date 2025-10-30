@@ -1,4 +1,5 @@
 ```
-# Test files
-*.test.js
+# GraphQL artifacts
+*.graphql
+
 ```
