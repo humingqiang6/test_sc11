@@ -1,53 +1,79 @@
-```
-# VBA files
-*.vba
-
-# Compiled and build artifacts
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
+# R-specific ignores
+*.Rproj.user/
+.Rhistory
+.RData
+.Rproj
+.Rprofile
+.Rbuildignore
+*.Rout.save
+*.Rout.fail
+*.Rout
+*.Rcheck/
+.Rinstignore
+.Rlibs/
 *.so
+*.dll
+*.dylib
+*.o
 *.a
-*.obj
-*.out
+*.tar.gz
+*.zip
+*~
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
+lib/
+libs/
+inst/lib/
+inst/libs/
 
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
+# R build artifacts
+src/*.o
+src/*.so
+src/*.dll
+src/*.dylib
+
+# R cache
+.Rcache/
+.Rproj.user/
+
+# R documentation
+man/*.Rd
+vignettes/*.html
+vignettes/*.pdf
+
+# R environment
+.Renviron
+.Rprofile
+.Rinstignore
+.Rbuildignore
+
+# General temp files
 *.tmp
-
-# System files
-.DS_Store
-Thumbs.db
-.env
-.env.local
-*.env.*
-
-# Logs
+*.swp
 *.log
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# General cache
+.DS_Store
+Thumbs.db
 
-# Compressed files
+# General build artifacts
+build/
+dist/
+target/
+*.out
+
+# General dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.gradle/
+.cargo/
+.pip/
+
+# General compressed files
 *.zip
 *.gz
 *.tar
@@ -70,4 +96,14 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+
+# General editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# General environment files
+.env
+.env.local
+*.env.*
