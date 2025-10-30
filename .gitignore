@@ -1,100 +1,24 @@
 ```
-# Compiled files
-*.class
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# Temp files
-*.tmp
-*.temp
+# Dependencies
+.venv/
+venv/
+node_modules/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.nox/
-.pytest_cache/
-.mypy_cache/
-
-# Node
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-node_modules/
-dist/
-build/
-.nyc_output/
-coverage/
-*.log
-
-# Java
-*.class
-*.war
-*.jar
-*.ear
-target/
-.gradle/
-!gradle-wrapper.properties
-
-# Scala
-*.class
-*.jar
-*.war
-*.ear
-.DS_Store
-target/
-lib_managed/
-src_managed/
-project/project/
-*.sbt
-lib/
-!README.md
-*.log
-logs/
-!logs/README.md
-tmp/
-!tmp/README.md
-temp/
-!temp/README.md
-.DS_Store
-Thumbs.db
-.scala_history
-.bloop/
-.metals/
-.vscode/
-.idea/
-
-# Original rules preserved
-*.log
 ```
