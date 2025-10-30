@@ -1,4 +1,1 @@
-```
-# XML files
-*.xml
-```
+Nothing should be ignored based on the provided file changes. The added files (`mysql_query_script.py` and `nreq5s59j5.py`) are Python source code files, which should not be ignored.
