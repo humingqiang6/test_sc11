@@ -1,8 +1,4 @@
 ```
-# R plots and generated images
-Rplots.pdf
-*.png
-
-# R script files (if generated)
-*.r
+# Generated files
+generated_methods_*.cr
 ```
