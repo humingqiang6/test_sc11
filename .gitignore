@@ -1,4 +1,1 @@
-```
-# Build system
-Makefile.project
-```
+Nothing to ignore - the change list contains only a source code file (.py) and no build artifacts, dependencies, or temporary files.
