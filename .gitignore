@@ -1,1 +1,24 @@
-Nothing needs to be added to .gitignore for this change list. The added file `VSb1EdAqEY.lua` is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.ji
+*.o
+*.obj
+*.out
+
+# Dependencies
+julia-*/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
