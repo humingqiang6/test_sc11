@@ -1,35 +1,5 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.exs~
-
-# Dependencies
-.deps/
-_build/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Elixir specific
-ebin/
-cover/
-erl_crash.dump
-*.ez
-.rebar3/
+# Configuration files
+*.yaml
+*.yml
 ```
