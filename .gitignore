@@ -1,4 +1,8 @@
 ```
-# GraphQL files - typically source code, not build artifacts
-# No ignores needed for .graphql files as they are source files
+# SQL query files (if they are generated/temporary)
+*.sql
+
+# If this is a generated query file, preserve it
+# Otherwise remove this line if it's a source file
+insert_users_query_*.sql
 ```
