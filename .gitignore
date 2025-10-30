@@ -1,12 +1,12 @@
 ```
 # Compiled and build artifacts
-*.ji
-*.o
-*.obj
-*.out
+*.solc
+*.bin
+*.abi
+*.json
 
 # Dependencies
-julia-*/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -16,9 +16,33 @@ julia-*/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
+
+# Coverage and testing
+coverage/
+htmlcov/
+*.coverage
+.pytest_cache/
+.mypy_cache/
+
+# Distribution
+dist/
+build/
+target/
+
+# Virtual environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# System files
+.DS_Store
+Thumbs.db
 ```
