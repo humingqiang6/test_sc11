@@ -1,17 +1,1 @@
-```
-# Database files
-*.db
-
-# Python compiled files
-*.pyc
-__pycache__/
-
-# Temporary Python files
-*.py~
-*.py.tmp
-
-# Environment files
-.env
-.env.local
-*.env.*
-```
+Nothing should be ignored based on the provided file changes. The only added file is `ViewController_2025.swift`, which is a Swift source code file and should not be ignored.
