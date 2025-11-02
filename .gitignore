@@ -1,4 +1,4 @@
 ```
-# Logs
-*.log
+# Compiled and build artifacts
+*.cr
 ```
