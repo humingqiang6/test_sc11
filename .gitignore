@@ -1,8 +1,43 @@
 ```
-# SQL query files (if they are generated/temporary)
-*.sql
+# Docker-related
+Dockerfile_*
 
-# If this is a generated query file, preserve it
-# Otherwise remove this line if it's a source file
-insert_users_query_*.sql
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+
+# Build artifacts
+dist/
+build/
+target/
+*.pyc
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# System files
+.DS_Store
+Thumbs.db
 ```
