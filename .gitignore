@@ -1,9 +1,1 @@
-```
-# Environment and config files
-.env
-.env.local
-*.env.*
-
-# Database config files (if they contain sensitive data)
-*.ini
-```
+Nothing to output - the change list contains only a source code file (.py) and no build artifacts, dependencies, or temp files that need to be ignored.
