@@ -1,25 +1,39 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-
-# Dependencies
-.venv/
-venv/
-
-# Logs and temp files
-*.log
+```powershell
+# PowerShell script compiled/intermediate files
+*.ps1xml
+*.psc1
+*.psd1
+*.psm1
+*.pssc
+*.psrc
+*.clixml
+*.diagspec
+*.xml
+*.cache
 *.tmp
-*.swp
+*.log
 
-# Environment
+# Common system files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Environment and config
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Backup files
+*~
+*.bak
+*.backup
 ```
