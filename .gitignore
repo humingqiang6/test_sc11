@@ -1,1 +1,49 @@
-Nothing to output - the added file 'greeting_module.ex' is a source code file (Elixir module) and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# iOS/Swift build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.dSYM/
+*.o
+*.lo
+*.la
+*.dylib
+*.so
+*.a
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+*.xcscmblueprint
+build/
+DerivedData/
+
+# Swift Package Manager
+.swiftpm/
+Package.resolved
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+Pods/
+Carthage/
+```
