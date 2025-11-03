@@ -1,1 +1,45 @@
-Nothing to output - the change list contains only a source code file (.swift) and no build artifacts, dependencies, or temp files that need to be ignored.
+```ruby
+# Compiled and build artifacts
+*.o
+*.obj
+*.so
+*.a
+*.dylib
+*.dll
+
+# Dependencies
+vendor/bundle/
+.bundle/
+.rvmrc
+.gem/
+*.gem
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+coverage/
+*.cov
+
+# Documentation
+doc/
+yard/
+*.rdoc
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
