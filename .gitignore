@@ -1,10 +1,17 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Configuration files that might contain sensitive data
-*config*.json
-server_config_*.json
+# Thrift generated files
+*.py
+*.js
+*.java
+*.go
+*.rb
+*.php
+*.cpp
+*.c
+*.h
+*.m4
+*.sln
+*.vcxproj
+*.csproj
+gen-*/
 ```
