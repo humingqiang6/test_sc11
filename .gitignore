@@ -1,4 +1,7 @@
 ```
-# XML files
-*.xml
+# Julia-specific ignores
+*.ji
+*.jl.cov
+*.jl.mem
+.julia/
 ```
