@@ -1,8 +1,5 @@
 ```
-# Temp files
-*.tmp
-temp_*.txt
-
-# Logs
-*.log
+# Generated from file changes
+# Proto files don't typically generate artifacts that need ignoring
+# Only source file added: profile_service.proto
 ```
