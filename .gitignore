@@ -1,13 +1,1 @@
-```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Database/sql files (if generated)
-*.sql
-```
+Nothing to output - the added file 'MoveForward_2201ceb3.cs' is a source code file and should not be ignored.
