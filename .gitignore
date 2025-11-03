@@ -1,5 +1,55 @@
-```markdown
-# Documentation templates
-README_*.md
-README_template.md
+```
+# Compiled and build artifacts
+*.vcd
+*.fst
+*.log
+*.tmp
+
+# Dependencies
+*.out
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and testing
+coverage/
+htmlcov/
+*.coverage
+.pytest_cache/
+.mypy_cache/
+
+# Distribution and build
+dist/
+build/
+target/
+.gradle/
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# System files
+.DS_Store
+Thumbs.db
+```
+
+Wait, let me reconsider this. The only added file is `four_bit_adder.v` which appears to be a Verilog source file. This is a source code file that should not be ignored. There are no build artifacts, dependency directories, or temporary files in the changes list.
+
+```
+
 ```
