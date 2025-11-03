@@ -1,4 +1,35 @@
 ```
-# SQL query files - no build artifacts, dependencies, or temp files detected
-# Only source/config files present, so no ignores needed
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.auxlock
+*.xdv
+*.run.xml
+*.bcf
+*.synctex(busy)
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# System files
+.DS_Store
+Thumbs.db
 ```
