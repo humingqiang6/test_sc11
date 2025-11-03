@@ -1,8 +1,50 @@
 ```
-# SQL query files (if they are generated/temporary)
-*.sql
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.out
 
-# If this is a generated query file, preserve it
-# Otherwise remove this line if it's a source file
-insert_users_query_*.sql
+# Dependencies
+.venv/
+venv/
+env/
+pip-log.txt
+pipenv.lock
+requirements.txt.bak
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python specific
+*.pyc
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+coverage/
+
+# Build directories
+build/
+dist/
+*.egg-info/
 ```
