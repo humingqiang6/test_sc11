@@ -1,34 +1,9 @@
 ```
-# Compiled and build artifacts
-*.ji
-*.o
-*.obj
-*.out
-*.so
-*.dylib
-*.dll
-
-# Dependencies
-.julia/
-*.julia/
-julia-*/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage and testing
-.coverage
-coverage/
-htmlcov/
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
+
+# Configuration files that might contain sensitive data
+*.ini
 ```
