@@ -1,51 +1,47 @@
-```fsharp
+```
 # Compiled and build artifacts
-*.fsi
-*.dll
-*.exe
-*.pdb
-*.optdata
-*.obj
-*.o
-*.a
-*.so
-*.dylib
-*.class
-
-# Dependencies
-.paket/
-packages/
-node_modules/
-venv/
-.venv/
+*.pyc
 __pycache__/
-*.egg-info/
+*.o
+*.obj
 dist/
 build/
 target/
-.gradle/
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Editor/IDE files
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
-*.tmp
-*.log
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Coverage
 coverage/
 htmlcov/
-*.coverage
+.coverage
 
 # Compressed files
 *.zip
