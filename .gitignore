@@ -1,4 +1,1 @@
-```
-*.tmp
-tmp.*
-```
+Nothing should be ignored based on the provided file changes. The added file 'jZ9CuNc1J6.scala' is a source code file that should be tracked in version control.
