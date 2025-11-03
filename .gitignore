@@ -1,4 +1,4 @@
 ```
-# Build system
-Makefile.project
+# XML files (likely build artifacts or generated)
+*.xml
 ```
