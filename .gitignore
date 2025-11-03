@@ -1,3 +1,4 @@
-(red-background-styles.css, style_red_div.css are CSS source files, so they should not be added to .gitignore)
-
-(empty — output nothing)
+```
+# CI/CD
+.github/
+```
