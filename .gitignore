@@ -1,1 +1,4 @@
-Nothing needs to be added to .gitignore for this change list. The added file '0fa14880d09511fd.jl' is a source code file (Julia file) and should not be ignored. There are no build artifacts, dependencies, or temporary files in the changes that require ignoring.
+```
+# Compiled and build artifacts
+*.html
+```
