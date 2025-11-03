@@ -1,62 +1,31 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-# Logs and temp files
+*.vcd
+*.fst
 *.log
 *.tmp
-*.swp
-# Environment
+*.out
+*.obj
+*.o
+
+# Simulation and synthesis tools
+sim/
+syn/
+work/
+*.pb
+
+# Environment and temp files
 .env
 .env.local
-*.env.*
+*.tmp
+
 # Editors
 .vscode/
 .idea/
-# Build directories
-build/
-dist/
-target/
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-# Java specific
-*.class
-*.jar
-*.war
-# C/C++ specific
-*.a
-*.so
-*.dll
-*.exe
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
 ```
