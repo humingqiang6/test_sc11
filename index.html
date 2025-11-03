@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vue Computed Property Filter Example</title>
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    // Define the component
+    const { createApp, ref, computed } = Vue;
+
+    const App = {
+      template: `
+        <div id="app">
+          <h1>Vue Computed Property Filter Example</h1>
+          
+          <div>
+            <label for="categoryFilter">Filter by category: </label>
+            <select id="categoryFilter" v-model="filterCategory">
+              <option value="">All</option>
+              <option value="fruit">Fruit</option>
+              <option value="vegetable">Vegetable</option>
+            </select>
+          </div>
+          
+          <h2>Original List ({{ items.length }} items)</h2>
+          <ul>
+            <li v-for="item in items" :key="item.id">
+              {{ item.name }} - {{ item.category }} - ${{ item.price }}
+            </li>
+          </ul>
+          
+          <h2>Filtered List ({{ filteredItems.length }} items)</h2>
+          <ul>
+            <li v-for="item in filteredItems" :key="item.id">
+              {{ item.name }} - {{ item.category }} - ${{ item.price }}
+            </li>
+          </ul>
+          
+          <button @click="saveFilteredList">Save Filtered List to File</button>
+        </div>
+      `,
+      setup() {
+        // Sample list data
+        const items = ref([
+          { id: 1, name: 'Apple', category: 'fruit', price: 1.20 },
+          { id: 2, name: 'Carrot', category: 'vegetable', price: 0.80 },
+          { id: 3, name: 'Banana', category: 'fruit', price: 0.90 },
+          { id: 4, name: 'Broccoli', category: 'vegetable', price: 1.50 },
+          { id: 5, name: 'Orange', category: 'fruit', price: 1.10 },
+          { id: 6, name: 'Spinach', category: 'vegetable', price: 2.00 }
+        ])
+
+        // Filter criteria
+        const filterCategory = ref('fruit')
+        
+        // Computed property to filter the list
+        const filteredItems = computed(() => {
+          if (!filterCategory.value) {
+            return items.value
+          }
+          return items.value.filter(item => item.category === filterCategory.value)
+        })
+
+        // Function to generate a random filename
+        const generateRandomFilename = () => {
+          const randomString = Math.random().toString(36).substring(2, 10);
+          return \`filtered-list-\${randomString}.json\`;
+        }
+
+        // Function to save filtered list to a file with random name
+        const saveFilteredList = () => {
+          const filename = generateRandomFilename();
+          const content = JSON.stringify({
+            filterCategory: filterCategory.value,
+            filteredItems: filteredItems.value,
+            timestamp: new Date().toISOString()
+          }, null, 2);
+          
+          // Create a Blob and download the file
+          const blob = new Blob([content], { type: 'application/json' });
+          const url = URL.createObjectURL(blob);
+          
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = filename;
+          document.body.appendChild(a);
+          a.click();
+          
+          // Clean up
+          setTimeout(() => {
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+          }, 0);
+        }
+
+        return {
+          items,
+          filterCategory,
+          filteredItems,
+          saveFilteredList
+        }
+      }
+    };
+
+    // Create and mount the app
+    createApp(App).mount('#app');
+  </script>
+</body>
+</html>
