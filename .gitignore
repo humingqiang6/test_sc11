@@ -1,42 +1,91 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.class
 *.o
 *.obj
-*.class
+*.out
 *.exe
 *.dll
 *.so
 *.a
-*.out
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
+lib_managed/
+project/target/
+target/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
+# Scala specific
+*.tasty
+*.jar
 
 # Editors
-.vscode/
 .idea/
+.vscode/
 
 # System files
 .DS_Store
 Thumbs.db
 
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
 # Coverage
 coverage/
 htmlcov/
 .coverage
+
+# Python (if mixed project)
+__pycache__/
+*.pyc
+*.pyo
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage*
+.nox/
+.pytest_cache/
+.mypy_cache/
+
+# Node.js (if mixed project)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
+dist/
+build/
+
+# Java (if mixed project)
+*.class
+*.war
+*.jar
+*.ear
+hs_err_pid*
+rebel.xml
+
+# C/C++ (if mixed project)
+*.o
+*.a
+*.so
+*.dll
+*.dylib
+*.exe
+*.out
+*.obj
 
 # Compressed files
 *.zip
