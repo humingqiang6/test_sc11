@@ -1,0 +1,51 @@
+/* Diseño de cuadrícula con Flexbox */
+
+/* Contenedor principal */
+.grid-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px; /* Espacio entre elementos */
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto; /* Centrar el contenedor */
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+/* Elementos de la cuadrícula */
+.grid-item {
+  flex: 1 1 calc(33.333% - 16px); /* Tres columnas por defecto */
+  min-width: 250px; /* Ancho mínimo para mantener la legibilidad */
+  background-color: #f0f8ff; /* Color de fondo claro */
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+  box-sizing: border-box;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Efecto hover para los elementos */
+.grid-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Ajuste para dispositivos móviles */
+@media (max-width: 768px) {
+  .grid-item {
+    flex: 1 1 100%; /* Una columna en móviles */
+  }
+}
+
+/* Opcional: Estilo para encabezados dentro de los elementos */
+.grid-item h3 {
+  margin-top: 0;
+  color: #333;
+}
+
+/* Opcional: Estilo para párrafos dentro de los elementos */
+.grid-item p {
+  color: #666;
+  line-height: 1.5;
+}
