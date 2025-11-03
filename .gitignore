@@ -1,4 +1,40 @@
 ```
-# XML files
-*.xml
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+.cabal-sandbox/
+dist/
+dist-newstyle/
+*.cabal/packages/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Haskell-specific
+*.hi
+*.dyn_hi
+*.dyn_o
+*.so
+*.dll
+*.prof
+*.vix
+*.tix
+hie.yaml
+.stack-work/
+.cabal/
+cabal.project.local
+cabal.project.local~
 ```
