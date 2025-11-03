@@ -1,4 +1,24 @@
 ```
-# Compiled and build artifacts
-*.ex
+# R plots and generated images
+Rplots.pdf
+*.png
+
+# R build artifacts
+*.rds
+*.RData
+.Rhistory
+.Rproj.user/
+
+# Temporary files
+*.tmp
+*~
+```
+
+Wait, let me reconsider. The scatter_plot.R is a source file that should not be ignored, and scatter_plot_9982.png appears to be a generated plot image. However, since the user specifically mentioned not to ignore image files, I should not add .png to the ignore list. But Rplots.pdf should be ignored as it's a generated artifact.
+
+Actually, re-reading rule #8: "If the list of file changes contains image-type file,such as '.png', '.jpg', '.jpeg', '.bmp', '.gif', '.webm', don't add them into .gitignore." This means I should NOT ignore the PNG files, so I should only add Rplots.pdf.
+
+```
+# R generated files
+Rplots.pdf
 ```
