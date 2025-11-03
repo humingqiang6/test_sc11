@@ -1,4 +1,9 @@
-```
-# SQL query files
-*.sql
+```yaml
+# YAML and configuration files
+*.yaml
+*.yml
+
+# Kubernetes/Deployment files
+*.yaml
+*.yml
 ```
