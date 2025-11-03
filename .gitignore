@@ -1,3 +1,1 @@
-(random_2b345b30a6821141.pl is a source code file, not a build artifact or temporary file, so it should not be added to .gitignore)
-
-(empty — output nothing)
+Nothing should be ignored since the added files are HTML files which are source code/config files.
