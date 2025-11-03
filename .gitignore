@@ -1,1 +1,19 @@
-Nothing should be ignored since the added files are both Python source files (.py) which are legitimate source code files that should be tracked in version control.
+```
+# Environment files
+.env
+.env.local
+.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
