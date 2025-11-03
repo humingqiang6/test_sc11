@@ -1,25 +1,8 @@
 ```
-# Environment and config files
-*.env
-*.env.*
-.env.local
-
-# Temporary and backup files
+# Temporary files
 *.tmp
-*.bak
-*~
-.swp
-.swo
+temp_random_name.txt
 
-# Logs
-*.log
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Backup files
-*~
-*.bak
-*.backup
+# Generated files
+*.cr
 ```
