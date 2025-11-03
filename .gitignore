@@ -1,33 +1,4 @@
-```swift
-# Xcode
-*.xcodeproj/
-*.xcworkspace/
-*.xcuserstate
-xcuserdata/
-
-# Build
-build/
-*.build/
-DerivedData/
-
-# Swift
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sbb
-*.sbl
-
-# Temporary files
-*.tmp
-*.temp
-*.log
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Dependencies
-Pods/
-Carthage/
+```toml
+# Configuration file
+Ze19XesxhUKO.toml
 ```
