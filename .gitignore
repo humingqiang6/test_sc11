@@ -1,44 +1,36 @@
 ```
-# Database files
-*.db
+# Configuration and deployment files
+*.yml
+*.yaml
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-.ENV/
-.ENV.local
-env.bak/
-venv.bak/
+# Serverless framework
+.serverless/
+.sls/
+serverless-state.json
+.s3/
+.cfn/
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.backup
+*~
 
 # Logs
 *.log
 
-# Temporary files
-*.tmp
-*.temp
-*~
-.DS_Store
-Thumbs.db
+# Environment files
+.env
+.env.local
+.env.*
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# IDE
+# IDE and editor files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Environment
-.env
-.env.local
-.env.*
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
