@@ -1,47 +1,22 @@
-```
-# Compiled and build artifacts
+*.f90.swp
+*.f90~
+*.mod
 *.o
 *.obj
+*.exe
+*.dll
+*.so
+*.a
 *.out
-
-# Dependencies
-__pycache__/
-*.pyc
-*.pyo
-
-# Logs and temp files
 *.log
 *.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Distribution
-dist/
-build/
-target/
-
-# Compression
-*.zip
 *.gz
 *.tar
-*.tgz
+*.zip
+*.rar
+*.7z
 *.bz2
 *.xz
-*.7z
-*.rar
 *.zst
 *.lz4
 *.lzh
@@ -56,4 +31,25 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+*.class
+node_modules/
+venv/
+.venv/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+coverage/
+htmlcov/
+.coverage
+*.env
+*.env.local
+*.env.*
