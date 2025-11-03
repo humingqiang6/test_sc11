@@ -1,5 +1,26 @@
-(todo-list-component.jsx is a source file, so no ignores needed)
+```
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+*.lock.hcl
 
-```gitignore
+# Logs and temp files
+*.log
+*.tmp
 
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
