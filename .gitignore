@@ -1,16 +1,14 @@
 ```
-# Database files
-*.db
-
-# Compiled Python files
+# Compiled and build artifacts
 *.pyc
 __pycache__/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
@@ -24,16 +22,31 @@ coverage/
 htmlcov/
 .coverage
 
-# Python cache
-.mypy_cache/
-.pytest_cache/
+# Python specific
+*.pyo
+*.pyd
+.Python
+*.so
 
-# Build directories
+# Distribution / packaging
+.Python
+*.egg-info/
+.eggs/
 dist/
 build/
-target/
+*.egg
+
+# MyPy cache
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pytest cache
+.pytest_cache/
 
 # Virtual environments
 venv/
 .venv/
+env/
+.venv.bak/
 ```
