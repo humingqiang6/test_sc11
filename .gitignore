@@ -1,6 +1,7 @@
-```
-# Compiled files
-*.class
-# Temp files
-*.tmp
+```yaml
+# Configuration and resource files
+*.yaml
+*.yml
+
+# Original rules preserved
 ```
