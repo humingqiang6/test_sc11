@@ -1,5 +1,17 @@
 ```
-# PowerShell script backup/swap files
-*.ps1~
-*~
+# Compiled and build artifacts
+*.bas
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
