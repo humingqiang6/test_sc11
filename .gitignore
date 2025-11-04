@@ -1,1 +1,45 @@
-Nothing should be ignored based on the provided file changes. The added file 'jZ9CuNc1J6.scala' is a source code file that should be tracked in version control.
+```
+# F# project build artifacts
+*.fsproj.user
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+
+# .NET build directories
+bin/
+obj/
+out/
+
+# Python artifacts (since there's a .py file)
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```

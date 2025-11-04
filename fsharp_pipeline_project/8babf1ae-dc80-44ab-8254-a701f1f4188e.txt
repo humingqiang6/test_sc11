@@ -1,0 +1,5 @@
+Processed: HELLO
+Processed: WORLD
+Processed: FSHARP
+Processed: PIPELINE
+Processed: EXAMPLE
