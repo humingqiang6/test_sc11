@@ -1,1 +1,15 @@
-Nothing should be ignored based on the provided file changes. The added file 'MyViewController.swift' is a source code file that should be tracked in version control.
+```
+# Temporary files
+*.tmp
+*~
+
+# PowerShell specific
+*.ps1xml
+*.psc1
+*.psd1
+*.psm1
+
+# System files
+.DS_Store
+Thumbs.db
+```
