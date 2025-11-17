@@ -1,21 +1,36 @@
 ```
-# Temporary and generated files
-*.tmp
-*.temp
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# Environment files
+# Dependencies
+.venv/
+venv/
+pip-tools/
+*.egg-info/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Docker related
-.dockerenv
-!docker-compose*.yml
+# Editors
+.vscode/
+.idea/
 
-# Logs
-*.log
+# Coverage reports
+.coverage
+htmlcov/
+coverage/
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Distribution artifacts
+dist/
+build/
+*.egg
+*.whl
 ```
