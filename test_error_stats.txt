@@ -1,0 +1,9 @@
+日志文件: /workspace/test.log
+错误次数: 4
+统计时间: Mon Nov 17 13:29:16 2025
+
+错误详情:
+1. 2023-01-01 10:01:00 ERROR Failed to connect to database
+2. 2023-01-01 10:03:00 ERROR Connection timeout
+3. 2023-01-01 10:05:00 ERROR Exception occurred in module
+4. 2023-01-01 10:07:00 FAIL Authentication failed
