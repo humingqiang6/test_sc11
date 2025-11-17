@@ -1,9 +1,23 @@
 ```
-# VBA/Office files
-*.bas
-*.vba
-*.vbs
-*.vbe
-*.ds_store
+# Compiled and build artifacts
+*.pl~
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
 Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
