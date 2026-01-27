@@ -1,0 +1,20 @@
+name: shard_example
+version: 0.1.0
+
+authors:
+  - Crystal User <user@example.com>
+
+targets:
+  shard_example:
+    main: src/shard_example.cr
+
+crystal: "1.0.0"
+
+license: MIT
+
+dependencies:
+  http:
+    github: crystal-lang/http-client
+
+development_dependencies:
+  ameba: "~> 1.0"
