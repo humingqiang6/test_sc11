@@ -1,13 +1,15 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-lib/
+# Elixir/Erlang specific ignores
+*.beam
+*.ez
+ebin/
+_build/
 deps/
-.sass-cache/
+
+# Environment
+.env
+.env.local
+.env.*
 
 # Logs and temp files
 *.log
@@ -17,7 +19,14 @@ deps/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Crystal-specific
-.crystal/
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage and testing
+cover/
+.coverage
 ```
