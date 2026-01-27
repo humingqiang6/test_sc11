@@ -1,4 +1,9 @@
 ```
-# Output files
-*.txt
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
 ```
