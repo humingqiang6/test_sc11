@@ -1,0 +1,18 @@
+FROM ubuntu:22.04
+
+# Configurar un volumen en el Dockerfile
+VOLUME /app/data
+
+# Crear el directorio y establecer permisos
+RUN mkdir -p /app/data && chmod -R 755 /app/data
+
+# Configurar un volumen adicional para configuraciones
+VOLUME /app/config
+
+RUN mkdir -p /app/config && chmod -R 755 /app/config
+
+# Directorio de trabajo
+WORKDIR /app
+
+# Comando por defecto
+CMD ["/bin/bash"]
