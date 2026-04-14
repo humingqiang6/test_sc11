@@ -1,9 +1,29 @@
-```
-# Environment and config files
+```rust
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+# Dependencies
+target/
+Cargo.lock
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Environment
 .env
 .env.local
 *.env.*
-
-# Database config files (if they contain sensitive data)
-*.ini
+# Editors
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+# Rust-specific
+**/*.rs.bk
+*.dSYM/
 ```
