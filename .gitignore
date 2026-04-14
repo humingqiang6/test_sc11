@@ -1,33 +1,19 @@
-```
-# Elixir specific ignores
-*.beam
-*.ez
-ebin/
-_build/
-cover/
-.erlang.cookie
-*.dump
+# Compiled and build artifacts
+*.sol~
 
 # Dependencies
-deps/
 node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 
 # Environment
 .env
 .env.local
 .env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
-
-# System
-.DS_Store
-Thumbs.db
-```
