@@ -1,5 +1,1 @@
-```
-# GraphQL artifacts
-*.graphql
-
-```
+Nothing needs to be added to .gitignore since only a TypeScript source file (.ts) was added, which is a source code file that should be tracked in version control.
